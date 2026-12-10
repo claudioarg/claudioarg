@@ -28,6 +28,7 @@ Details and caveats are in each project's README.
 | [irrbb-lab](https://github.com/claudioarg/irrbb-lab) | Basel interest-rate shocks on an illustrative bank (EVE and NII) | The deposit assumptions decide the answer: a parallel rate rise costs 11% to 54% of Tier 1. | 9&nbsp;Dec&nbsp;2026 |
 | [reservas-bcra](https://github.com/claudioarg/reservas-bcra) | Where did BCRA reserves come from and go, 2003-2026? | Up USD 38.3 billion in total; market purchases added USD 94.6 billion, mostly offset by other sources. | 10&nbsp;Dec&nbsp;2026 |
 | [balance-bench](https://github.com/claudioarg/balance-bench) | How well do simple rules read figures from annual reports? | 34% recall on the tuning filings, 5% on held-out ones: rules do not carry over to new layouts. | 10&nbsp;Dec&nbsp;2026 |
+| [cuanto-para-dolarizar](https://github.com/claudioarg/cuanto-para-dolarizar) | How many dollars would Argentina need to dollarize today? | Gross reserves cover the monetary base (USD 30,072 m), but currency plus private peso deposits needs USD 99,051 m, 2.0 times gross reserves. | 10&nbsp;Dec&nbsp;2026 |
 
 ### Markets and game theory
 
