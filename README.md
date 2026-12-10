@@ -44,6 +44,7 @@ Details and caveats are in each project's README.
 | [pobreza-eph](https://github.com/claudioarg/pobreza-eph) | Poverty from EPH microdata, and growth vs redistribution | Replicates INDEC within 0.11 pp on average; poverty fell from 52.9% (2024S1) to 32.2% (2026S1). | 9&nbsp;Dec&nbsp;2026 |
 | [compras-abiertas](https://github.com/claudioarg/compras-abiertas) | Low-competition red flags in public procurement | Awards without competition fell from 10.8% to 5.4% of procedures (2019 to 2025), but not in pesos. | 9&nbsp;Dec&nbsp;2026 |
 | [vintages-ar](https://github.com/claudioarg/vintages-ar) | Which official figure was known on each date? | Capturing versions since 2026-12-09; no revisions recorded yet. | 9&nbsp;Dec&nbsp;2026 |
+| [whatif-moratoria-previsional](https://github.com/claudioarg/whatif-moratoria-previsional) | What if the pension moratoria had not existed? (scenario, not a forecast) | Coverage of people aged 60 to 90 would fall from 84.6% to 35.6%-77.5%; net saving 1.18% to 2.28% of GDP. | 10&nbsp;Dec&nbsp;2026 |
 
 ## Tools
 
