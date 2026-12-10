@@ -29,6 +29,7 @@ Details and caveats are in each project's README.
 | [reservas-bcra](https://github.com/claudioarg/reservas-bcra) | Where did BCRA reserves come from and go, 2003-2026? | Up USD 38.3 billion in total; market purchases added USD 94.6 billion, mostly offset by other sources. | 10&nbsp;Dec&nbsp;2026 |
 | [balance-bench](https://github.com/claudioarg/balance-bench) | How well do simple rules read figures from annual reports? | 34% recall on the tuning filings, 5% on held-out ones: rules do not carry over to new layouts. | 10&nbsp;Dec&nbsp;2026 |
 | [cuanto-para-dolarizar](https://github.com/claudioarg/cuanto-para-dolarizar) | How many dollars would Argentina need to dollarize today? | Gross reserves cover the monetary base (USD 30,072 m), but currency plus private peso deposits needs USD 99,051 m, 2.0 times gross reserves. | 10&nbsp;Dec&nbsp;2026 |
+| [reservas-meta](https://github.com/claudioarg/reservas-meta) | How many dollars a day must the BCRA buy to hit the IMF net reserves target by 31 Dec 2026? | To close a USD 1,427 m gap in 18 business days it must buy USD 79 m a day, 2.6 times its November pace, or USD 132 m a day if recent outflows continue. | 10&nbsp;Dec&nbsp;2026 |
 
 ### Markets and game theory
 
