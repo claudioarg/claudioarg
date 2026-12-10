@@ -48,6 +48,7 @@ Details and caveats are in each project's README.
 | [vintages-ar](https://github.com/claudioarg/vintages-ar) | Which official figure was known on each date? | Capturing versions since 2026-12-09; no revisions recorded yet. | 9&nbsp;Dec&nbsp;2026 |
 | [whatif-moratoria-previsional](https://github.com/claudioarg/whatif-moratoria-previsional) | What if the pension moratoria had not existed? (scenario, not a forecast) | Coverage of people aged 60 to 90 would fall from 84.6% to 35.6%-77.5%; net saving 1.18% to 2.28% of GDP. | 10&nbsp;Dec&nbsp;2026 |
 | [deuda-sostenible](https://github.com/claudioarg/deuda-sostenible) | What primary surplus keeps Argentina's debt stable or brings it down to 50% of GDP by 2031? | Reaching 50% from 69.4% of GDP needs a primary surplus of 3.66% of GDP a year, against a recurring 0.90% today (1.86% to 7.80% across scenarios). | 10&nbsp;Dec&nbsp;2026 |
+| [alquiler-accesible](https://github.com/claudioarg/alquiler-accesible) | What household income does it take to rent a typical Buenos Aires City apartment within the 30% rule? | A 2-room apartment needs ARS 2,666,980 a month; 45.9% of renter households reach it, and only 20.7% of workers on one salary. | 10&nbsp;Dec&nbsp;2026 |
 
 ## Tools
 
