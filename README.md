@@ -33,7 +33,7 @@ Details and caveats are in each project's README.
 
 | Project | Question | Main result | Last update |
 |---|---|---|---|
-| [colusion-algoritmica](https://github.com/claudioarg/colusion-algoritmica) | Do Q-learning pricing agents learn to collude? (Calvano et al. 2020) | Yes: mean profit gain 0.849, as in the paper; deviations are punished in 93.6% of cases. | 2026-12-09 |
+| [colusion-algoritmica](https://github.com/claudioarg/colusion-algoritmica) | Do Q-learning pricing agents learn to collude? (Calvano et al. 2020) | Yes: mean profit gain 0.849, as in the paper; a price cut is unprofitable in 93.6% of cases. | 2026-12-09 |
 | [subasta-lab](https://github.com/claudioarg/subasta-lab) | A double-auction market you play in the browser against bots | Teaching tool: switch on a price ceiling or a tax and watch market efficiency fall. | 2026-12-09 |
 
 ### Public policy and data
