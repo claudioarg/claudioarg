@@ -26,6 +26,7 @@ what the results do not show.
 - [pobreza-eph](https://github.com/claudioarg/pobreza-eph): poverty and a growth/redistribution decomposition
 - [compras-abiertas](https://github.com/claudioarg/compras-abiertas): red flags in public procurement
 - [vintages-ar](https://github.com/claudioarg/vintages-ar): which official figure was known on each date
+- [reservas-bcra](https://github.com/claudioarg/reservas-bcra): where central bank reserves came from and went, by source and government
 
 ## Tools
 
