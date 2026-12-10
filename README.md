@@ -4,29 +4,46 @@ Economics student from Buenos Aires, Argentina, learning to build software aroun
 Projects are built with AI assistance. Each README states its sources, its limits and
 what the results do not show.
 
-## Forecasting and econometrics
-- [rem-scorecard](https://github.com/claudioarg/rem-scorecard): how accurate are the market forecasts of inflation and the exchange rate?
-- [ipc-jerarquico](https://github.com/claudioarg/ipc-jerarquico): does reconciling hierarchical forecasts improve CPI forecasts?
-- [passthrough](https://github.com/claudioarg/passthrough): exchange-rate pass-through to consumer prices
-- [emae-nowcast](https://github.com/claudioarg/emae-nowcast): nowcast of economic activity with publication lags
-- [vacamuerta-empleo](https://github.com/claudioarg/vacamuerta-empleo): did the Vaca Muerta boom raise non-oil employment?
+## Projects and results
 
-## Finance
-- [curvas-bonos](https://github.com/claudioarg/curvas-bonos): yield, duration and curve fit for Argentine USD bonds
-- [riesgo-default](https://github.com/claudioarg/riesgo-default): default probabilities implied by bond prices
-- [irrbb-lab](https://github.com/claudioarg/irrbb-lab): Basel interest-rate shocks on an illustrative bank
-- [balance-bench](https://github.com/claudioarg/balance-bench): how well simple rules read figures from annual reports
+One line per project: the question, the main result in short, and the date of the last update.
+Details and caveats are in each project's README.
 
-## Markets and game theory
-- [colusion-algoritmica](https://github.com/claudioarg/colusion-algoritmica): can Q-learning pricing agents learn to collude?
-- [subasta-lab](https://github.com/claudioarg/subasta-lab): a double-auction market you play in the browser
+### Forecasting and econometrics
 
-## Public policy and data
-- [ajuste-fiscal-ar](https://github.com/claudioarg/ajuste-fiscal-ar): what explains the change in the fiscal result
-- [pobreza-eph](https://github.com/claudioarg/pobreza-eph): poverty and a growth/redistribution decomposition
-- [compras-abiertas](https://github.com/claudioarg/compras-abiertas): red flags in public procurement
-- [vintages-ar](https://github.com/claudioarg/vintages-ar): which official figure was known on each date
-- [reservas-bcra](https://github.com/claudioarg/reservas-bcra): where central bank reserves came from and went, by source and government
+| Project | Question | Main result | Last update |
+|---|---|---|---|
+| [rem-scorecard](https://github.com/claudioarg/rem-scorecard) | How accurate are market forecasts of inflation and the exchange rate (BCRA REM)? | Beat a naive forecast at every horizon, but under-predict inflation 3 to 6 months ahead by 0.56 to 0.95 pp a month. | 2026-12-10 |
+| [ipc-jerarquico](https://github.com/claudioarg/ipc-jerarquico) | Does forecasting the CPI from its 72 region-by-division parts improve the headline forecast? | No. Reconciled forecasts are equal or slightly worse than a direct model on the headline. | 2026-12-09 |
+| [passthrough](https://github.com/claudioarg/passthrough) | How much do consumer prices move after the exchange rate moves? | About 0.17 pp on impact and 0.6 pp after six months per 1% depreciation; the 12-month response is not pinned down. | 2026-12-09 |
+| [emae-nowcast](https://github.com/claudioarg/emae-nowcast) | Can earlier indicators nowcast economic activity (EMAE) before INDEC publishes it? | Weak result: the bridge model does not reliably beat an AR benchmark; the gain is concentrated in 2021. | 2026-12-09 |
+| [vacamuerta-empleo](https://github.com/claudioarg/vacamuerta-empleo) | Did the Vaca Muerta boom raise non-oil private employment? | Not identified: about +4%, but no randomization p-value is below 0.11. | 2026-12-09 |
+
+### Finance
+
+| Project | Question | Main result | Last update |
+|---|---|---|---|
+| [curvas-bonos](https://github.com/claudioarg/curvas-bonos) | Yield, duration and curve fit of Argentine USD sovereign bonds | Local-law bonds yield 74 to 228 bp more than the New York law curve for the same cash flows. | 2026-12-09 |
+| [riesgo-default](https://github.com/claudioarg/riesgo-default) | What default probability do bond prices imply? | The recovery assumption dominates: moving it from 0% to 40% roughly doubles the implied hazard. | 2026-12-09 |
+| [irrbb-lab](https://github.com/claudioarg/irrbb-lab) | Basel interest-rate shocks on an illustrative bank (EVE and NII) | The deposit assumptions decide the answer: a parallel rate rise costs 11% to 54% of Tier 1. | 2026-12-09 |
+| [reservas-bcra](https://github.com/claudioarg/reservas-bcra) | Where did BCRA reserves come from and go, 2003-2026? | Up USD 38.3 billion in total; market purchases added USD 94.6 billion, mostly offset by other sources. | 2026-12-10 |
+| [balance-bench](https://github.com/claudioarg/balance-bench) | How well do simple rules read figures from annual reports? | 34% recall on the tuning filings, 5% on held-out ones: rules do not carry over to new layouts. | 2026-12-10 |
+
+### Markets and game theory
+
+| Project | Question | Main result | Last update |
+|---|---|---|---|
+| [colusion-algoritmica](https://github.com/claudioarg/colusion-algoritmica) | Do Q-learning pricing agents learn to collude? (Calvano et al. 2020) | Yes: mean profit gain 0.849, as in the paper; deviations are punished in 93.6% of cases. | 2026-12-09 |
+| [subasta-lab](https://github.com/claudioarg/subasta-lab) | A double-auction market you play in the browser against bots | Teaching tool: switch on a price ceiling or a tax and watch market efficiency fall. | 2026-12-09 |
+
+### Public policy and data
+
+| Project | Question | Main result | Last update |
+|---|---|---|---|
+| [ajuste-fiscal-ar](https://github.com/claudioarg/ajuste-fiscal-ar) | What explains the change in Argentina's fiscal result, in real terms? | A spending cut: real primary spending fell 27.5% from 2023 to 2024, revenue 5.6%. | 2026-12-09 |
+| [pobreza-eph](https://github.com/claudioarg/pobreza-eph) | Poverty from EPH microdata, and growth vs redistribution | Replicates INDEC within 0.11 pp on average; poverty fell from 52.9% (2024S1) to 32.2% (2026S1). | 2026-12-09 |
+| [compras-abiertas](https://github.com/claudioarg/compras-abiertas) | Low-competition red flags in public procurement | Awards without competition fell from 10.8% to 5.4% of procedures (2019 to 2025), but not in pesos. | 2026-12-09 |
+| [vintages-ar](https://github.com/claudioarg/vintages-ar) | Which official figure was known on each date? | Capturing versions since 2026-12-09; no revisions recorded yet. | 2026-12-09 |
 
 ## Tools
 
